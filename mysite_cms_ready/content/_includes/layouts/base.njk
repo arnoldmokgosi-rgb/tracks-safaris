@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header>
+    <img src="/assets/logo.png" alt="Logo" style="height:60px;">
+    <nav><a href="/">Home</a> | <a href="/chobe/">Chobe</a> | <a href="/okavango/">Okavango</a> | <a href="/kalahari/">Kalahari</a></nav>
+  </header>
+  <main>
+    {{ content | safe }}
+  </main>
+  <footer>
+    <p>{{ footer | default("Tracks Adventure Safaris") }}</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "tracks-safaris-cms",
+  "version": "1.0.0",
+  "description": "CMS-ready Tracks Safari site (Eleventy + Decap CMS)",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@11ty/eleventy": "^1.0.0"
+  }
+}
